@@ -786,8 +786,8 @@ Limits:
 - The caught types and the rethrow are matched by name. A `throw e` under any condition, or in a lambda which never
   runs, counts as a rethrow.
 
-detekt has a similar rule of its own, `SuspendFunSwallowedCancellation`. According to the README of this rule set,
-detekt 2 ships it as a check of the same kind, and in detekt 1 it covers `runCatching` only. This rule covers
+detekt has a similar rule of its own, `SuspendFunSwallowedCancellation`. In detekt 2.0.0-alpha.6 it checks
+`try` / `catch` as well, in detekt 1.23.8 it covers `runCatching` only. This rule covers
 `try` / `catch`, and does not look at `runCatching`.
 
 ```yaml
